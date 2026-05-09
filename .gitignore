@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Environment Variables
+.env
+.env.*
+
+# API Keys / Secrets
+secrets.json
+config.json
+
+# SQLite Database
+*.sqlite3
+db.sqlite3
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Node Modules (for React frontend)
+node_modules/
+
+# React Build Folder
+build/
+
+# Coverage / Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Static Files
+staticfiles/
+
+# Media Uploads
+media/
+
+# Cache
+.cache/
+
+# Type Checking
+.mypy_cache/
+
+# Package files
+dist/
+*.egg-info/
+
+# Temporary files
+*.tmp
+*.temp
